@@ -50,9 +50,3 @@ By querying across these interconnected tables, I extracted insights about skill
 - ☁️ Cloud platforms: AWS and Azure are critical for modern data engineering roles- 
 - 🧱 Infra & tooling: Kubernetes, Docker, and Terraform are associated with premium salaries
 - 🔥 Big data tools: Apache Spark shows strong demand with competitive compensation
-
-- **Grouping**: `GROUP BY` for categorical analysis by skill
-- **Mathematical Functions**: `LN()` for natural logarithm transformation to normalize demand metrics
-- **Calculated Metrics**: Derived optimal score combining log-transformed demand with median salary
-- **HAVING Clause**: Filtering aggregated results (skills with >= 100 postings)
-- **NULL Handling**: Proper filtering of incomplete records (`salary_year_avg IS NOT NULL`)
