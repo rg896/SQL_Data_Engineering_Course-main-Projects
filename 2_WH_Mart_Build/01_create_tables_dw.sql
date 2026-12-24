@@ -1,9 +1,4 @@
 -- Step 1: DW - Create star schema tables (Data Warehouse)
--- Run this first
-
--- Set up initial configurations
-PRAGMA enable_progress_bar;
-PRAGMA enable_checkpoint_on_shutdown;
 
 -- Drop existing tables if they exist (for idempotency)
 DROP TABLE IF EXISTS skills_job_dim;
